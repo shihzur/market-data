@@ -29,6 +29,8 @@ MIN_RR = 2.0
 MAX_STOP_PCT = 0.08          # skip setups with stop farther than 8%
 MIN_PRICE = 10.0
 MIN_DOLLAR_VOL = 20e6
+MAX_POSITION_USD = float(os.environ.get("MAX_POSITION_USD", "12000"))  # ~15% of account per idea
+MIN_STOP_ATR = 1.0           # stop at least 1 ATR below entry (avoid noise stops)
 EARNINGS_BUFFER_DAYS = 45    # earnings must be after the ~6 week holding window
 AI_HW_INDUSTRIES = ("Semiconductors", "Semiconductor", "Technology Hardware")
 
@@ -63,13 +65,24 @@ def load_universe() -> pd.DataFrame:
         nq_html = requests.get("https://en.wikipedia.org/wiki/Nasdaq-100", headers=hdr, timeout=30).text
         nq = None
         for t in pd.read_html(io.StringIO(nq_html)):
-            cols = [str(c) for c in t.columns]
-            if "Ticker" in cols or "Symbol" in cols:
-                t = t.rename(columns={"Ticker": "ticker", "Symbol": "ticker", "Company": "name",
-                                      "GICS Sector": "sector", "GICS Sub-Industry": "industry"})
-                if len(t) >= 90:
-                    nq = t
-                    break
+            if isinstance(t.columns, pd.MultiIndex):
+                t.columns = [str(c[-1]) for c in t.columns]
+            t.columns = [str(c).strip() for c in t.columns]
+            tcol = next((c for c in t.columns if c.lower().startswith(("ticker", "symbol"))), None)
+            if tcol and 90 <= len(t) <= 110:
+                ren = {tcol: "ticker"}
+                for c in t.columns:
+                    cl = c.lower()
+                    if cl.startswith("company") or cl.startswith("security"):
+                        ren[c] = "name"
+                    elif "sector" in cl and "sub" not in cl:
+                        ren[c] = "sector"
+                    elif "sub-industry" in cl or "subsector" in cl or "sub-sector" in cl:
+                        ren[c] = "industry"
+                nq = t.rename(columns=ren)
+                break
+        if nq is None:
+            errors.append("nasdaq-100 table not found on wikipedia")
         frames = [sp]
         if nq is not None:
             for c in ["name", "sector", "industry"]:
@@ -264,7 +277,8 @@ def find_setups(t: str, d: pd.DataFrame, m: dict) -> list[dict]:
         return out
 
     def build(kind: str, entry: float, stop: float, order: str, why: str):
-        if stop >= entry:
+        stop = min(stop, entry - MIN_STOP_ATR * a)
+        if stop <= 0:
             return
         risk = entry - stop
         if risk / entry > MAX_STOP_PCT:
@@ -273,12 +287,16 @@ def find_setups(t: str, d: pd.DataFrame, m: dict) -> list[dict]:
         rr = (target - entry) / risk
         if rr < MIN_RR:
             return
-        shares = int(RISK_USD // risk)
+        shares_risk = int(RISK_USD // risk)
+        shares = min(shares_risk, int(MAX_POSITION_USD // entry))
+        if shares < 1:
+            return
         out.append({
             "ticker": t, "setup": kind, "order": order, "why": why,
             "entry": round(entry, 2), "stop": round(stop, 2), "target": round(target, 2),
             "risk_pct": round(risk / entry * 100, 1), "rr": round(rr, 1),
             "shares": shares, "position_usd": round(shares * entry),
+            "risk_usd": round(shares * risk), "capped_by_position_limit": shares < shares_risk,
             "resistance_52w": round(m["high52w"], 2) if entry < m["high52w"] < target else None,
         })
 
