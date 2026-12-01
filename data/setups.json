@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01 11:15",
+ "generated_utc": "2026-12-01 11:34",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -7,7 +7,7 @@
   "max_stop_pct": 0.08,
   "earnings_buffer_days": 45
  },
- "total_raw": 137,
+ "total_raw": 139,
  "setups": [
   {
    "ticker": "BBY",
