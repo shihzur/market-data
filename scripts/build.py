@@ -62,7 +62,7 @@ def load_universe() -> pd.DataFrame:
         sp = pd.read_html(io.StringIO(sp_html), attrs={"id": "constituents"})[0]
         sp = sp.rename(columns={"Symbol": "ticker", "GICS Sector": "sector", "GICS Sub-Industry": "industry", "Security": "name"})
         sp = sp[["ticker", "name", "sector", "industry"]]
-        nq_html = requests.get("https://en.wikipedia.org/wiki/Nasdaq-100", headers=hdr, timeout=30).text
+        nq_html = requests.get("https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies", headers=hdr, timeout=30).text
         nq = None
         for t in pd.read_html(io.StringIO(nq_html)):
             if isinstance(t.columns, pd.MultiIndex):
@@ -75,7 +75,7 @@ def load_universe() -> pd.DataFrame:
                     cl = c.lower()
                     if cl.startswith("company") or cl.startswith("security"):
                         ren[c] = "name"
-                    elif "sector" in cl and "sub" not in cl:
+                    elif ("sector" in cl or cl.startswith("icb industry")) and "sub" not in cl:
                         ren[c] = "sector"
                     elif "sub-industry" in cl or "subsector" in cl or "sub-sector" in cl:
                         ren[c] = "industry"
