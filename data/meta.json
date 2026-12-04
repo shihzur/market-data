@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-04 21:11",
- "finished_utc": "2026-12-04 21:12",
+ "generated_utc": "2026-12-04 21:41",
+ "finished_utc": "2026-12-04 21:41",
  "universe": 518,
  "downloaded": 547,
  "watchlist": 46,
@@ -9,19 +9,19 @@
   "pct_above_sma50": 0.629,
   "pct_above_sma200": 0.586,
   "sector_chg_5d": {
-   "Communication Services": 0.0113,
+   "Communication Services": 0.0114,
    "Consumer Discretionary": -0.0004,
    "Consumer Staples": 0.006,
-   "Energy": 0.013,
+   "Energy": 0.0132,
    "Financials": -0.0198,
-   "Health Care": 0.0044,
-   "Industrials": 0.0236,
+   "Health Care": 0.0043,
+   "Industrials": 0.0243,
    "Information Technology": 0.0347,
-   "Materials": -0.0018,
+   "Materials": -0.0017,
    "Real Estate": 0.0026,
    "Technology": -0.013,
    "Telecommunications": -0.0118,
-   "Utilities": 0.0111
+   "Utilities": 0.0112
   }
  },
  "errors": []
