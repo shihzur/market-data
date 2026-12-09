@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08 23:47",
+ "generated_utc": "2026-12-09 00:21",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -7,7 +7,7 @@
   "max_stop_pct": 0.08,
   "earnings_buffer_days": 45
  },
- "total_raw": 135,
+ "total_raw": 134,
  "setups": [
   {
    "ticker": "PTC",
@@ -31,7 +31,7 @@
    "vol_ratio": 0.22,
    "atr_pct": 0.6,
    "earnings": "2027-02-09",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -56,7 +56,7 @@
    "vol_ratio": 0.76,
    "atr_pct": 2.7,
    "earnings": "2027-02-01",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -81,7 +81,7 @@
    "vol_ratio": 0.5,
    "atr_pct": 2.4,
    "earnings": "2027-02-04",
-   "earnings_days": 58,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -106,7 +106,7 @@
    "vol_ratio": 1.02,
    "atr_pct": 1.9,
    "earnings": "2027-02-09",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -131,7 +131,7 @@
    "vol_ratio": 0.71,
    "atr_pct": 2.6,
    "earnings": "2027-02-24",
-   "earnings_days": 78,
+   "earnings_days": 77,
    "earnings_ok": true
   },
   {
@@ -156,7 +156,7 @@
    "vol_ratio": 0.55,
    "atr_pct": 3.4,
    "earnings": "2027-01-26",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -181,7 +181,7 @@
    "vol_ratio": 0.68,
    "atr_pct": 2.5,
    "earnings": "2027-02-03",
-   "earnings_days": 57,
+   "earnings_days": 56,
    "earnings_ok": true
   },
   {
@@ -206,7 +206,7 @@
    "vol_ratio": 0.75,
    "atr_pct": 3.7,
    "earnings": "2027-02-01",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -231,7 +231,7 @@
    "vol_ratio": 0.65,
    "atr_pct": 2.5,
    "earnings": "2027-02-09",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -256,7 +256,7 @@
    "vol_ratio": 0.77,
    "atr_pct": 3.0,
    "earnings": "2027-03-04",
-   "earnings_days": 86,
+   "earnings_days": 85,
    "earnings_ok": true
   },
   {
@@ -281,7 +281,7 @@
    "vol_ratio": 2.0,
    "atr_pct": 2.3,
    "earnings": "2027-01-28",
-   "earnings_days": 51,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -306,7 +306,7 @@
    "vol_ratio": 0.67,
    "atr_pct": 2.5,
    "earnings": "2027-02-02",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   },
   {
@@ -331,7 +331,7 @@
    "vol_ratio": 1.02,
    "atr_pct": 2.7,
    "earnings": "2027-02-09",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -356,7 +356,7 @@
    "vol_ratio": 0.82,
    "atr_pct": 2.8,
    "earnings": "2027-02-25",
-   "earnings_days": 79,
+   "earnings_days": 78,
    "earnings_ok": true
   },
   {
@@ -381,7 +381,7 @@
    "vol_ratio": 1.45,
    "atr_pct": 3.2,
    "earnings": "2027-03-11",
-   "earnings_days": 93,
+   "earnings_days": 92,
    "earnings_ok": true
   },
   {
@@ -406,7 +406,7 @@
    "vol_ratio": 0.78,
    "atr_pct": 1.9,
    "earnings": "2027-02-10",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -431,7 +431,7 @@
    "vol_ratio": 0.89,
    "atr_pct": 2.1,
    "earnings": "2027-01-28",
-   "earnings_days": 51,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -456,7 +456,7 @@
    "vol_ratio": 0.65,
    "atr_pct": 2.0,
    "earnings": "2027-01-27",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -481,7 +481,7 @@
    "vol_ratio": 0.93,
    "atr_pct": 2.5,
    "earnings": "2027-02-17",
-   "earnings_days": 71,
+   "earnings_days": 70,
    "earnings_ok": true
   },
   {
@@ -506,7 +506,7 @@
    "vol_ratio": 0.55,
    "atr_pct": 2.3,
    "earnings": "2027-01-26",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -531,7 +531,7 @@
    "vol_ratio": 0.68,
    "atr_pct": 2.0,
    "earnings": "2027-02-23",
-   "earnings_days": 77,
+   "earnings_days": 76,
    "earnings_ok": true
   },
   {
@@ -556,7 +556,7 @@
    "vol_ratio": 0.93,
    "atr_pct": 2.2,
    "earnings": "2027-02-09",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -581,7 +581,7 @@
    "vol_ratio": 0.61,
    "atr_pct": 2.0,
    "earnings": "2027-01-28",
-   "earnings_days": 51,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -606,7 +606,7 @@
    "vol_ratio": 0.69,
    "atr_pct": 1.9,
    "earnings": "2027-01-26",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -631,7 +631,7 @@
    "vol_ratio": 0.84,
    "atr_pct": 3.1,
    "earnings": "2027-02-11",
-   "earnings_days": 65,
+   "earnings_days": 64,
    "earnings_ok": true
   },
   {
@@ -656,7 +656,7 @@
    "vol_ratio": 0.5,
    "atr_pct": 2.5,
    "earnings": "2027-01-26",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -681,7 +681,7 @@
    "vol_ratio": 0.66,
    "atr_pct": 1.8,
    "earnings": "2027-02-18",
-   "earnings_days": 72,
+   "earnings_days": 71,
    "earnings_ok": true
   },
   {
@@ -706,7 +706,7 @@
    "vol_ratio": 0.81,
    "atr_pct": 2.8,
    "earnings": "2027-02-10",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -731,7 +731,7 @@
    "vol_ratio": 1.05,
    "atr_pct": 1.9,
    "earnings": "2027-01-29",
-   "earnings_days": 52,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -756,7 +756,7 @@
    "vol_ratio": 1.05,
    "atr_pct": 1.9,
    "earnings": "2027-01-29",
-   "earnings_days": 52,
+   "earnings_days": 51,
    "earnings_ok": true
   }
  ],
