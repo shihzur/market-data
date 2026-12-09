@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09 00:21",
- "finished_utc": "2026-12-09 00:21",
+ "generated_utc": "2026-12-09 14:16",
+ "finished_utc": "2026-12-09 14:16",
  "universe": 518,
  "downloaded": 548,
  "watchlist": 46,
@@ -14,13 +14,13 @@
    "Consumer Staples": 0.0199,
    "Energy": -0.0249,
    "Financials": -0.0157,
-   "Health Care": 0.0201,
+   "Health Care": 0.0198,
    "Industrials": -0.0112,
    "Information Technology": -0.0341,
-   "Materials": -0.0169,
+   "Materials": -0.0189,
    "Real Estate": 0.0049,
    "Technology": -0.1071,
-   "Telecommunications": -0.0173,
+   "Telecommunications": -0.0172,
    "Utilities": -0.0039
   }
  },
