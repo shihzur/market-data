@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-11 06:09",
- "finished_utc": "2026-12-11 06:10",
+ "generated_utc": "2026-12-11 06:49",
+ "finished_utc": "2026-12-11 06:50",
  "universe": 518,
- "downloaded": 548,
+ "downloaded": 549,
  "watchlist": 46,
  "setups": 54,
  "breadth": {
-  "pct_above_sma50": 0.409,
-  "pct_above_sma200": 0.496,
+  "pct_above_sma50": 0.41,
+  "pct_above_sma200": 0.497,
   "sector_chg_5d": {
    "Communication Services": 0.0197,
    "Consumer Discretionary": -0.0263,
