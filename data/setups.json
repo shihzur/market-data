@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12 06:47",
+ "generated_utc": "2026-12-14 14:15",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -31,7 +31,7 @@
    "vol_ratio": 0.38,
    "atr_pct": 0.5,
    "earnings": "2027-02-09",
-   "earnings_days": 59,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -56,32 +56,7 @@
    "vol_ratio": 1.44,
    "atr_pct": 3.9,
    "earnings": "2027-02-10",
-   "earnings_days": 60,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "REGN",
-   "setup": "breakout",
-   "order": "buy stop",
-   "why": "база 11% за 10 дн. под максимумом 20 дн. 1068.00",
-   "entry": 1070.14,
-   "stop": 998.86,
-   "target": 1284.16,
-   "risk_pct": 6.7,
-   "rr": 3.0,
-   "shares": 11,
-   "position_usd": 11771,
-   "risk_usd": 784,
-   "capped_by_position_limit": true,
-   "resistance_52w": null,
-   "sector": "Health Care",
-   "industry": "Biotechnology",
-   "ai_hardware": false,
-   "rs_63d": 0.415,
-   "vol_ratio": 0.79,
-   "atr_pct": 2.6,
-   "earnings": "2027-01-28",
-   "earnings_days": 47,
+   "earnings_days": 58,
    "earnings_ok": true
   },
   {
@@ -106,7 +81,7 @@
    "vol_ratio": 0.67,
    "atr_pct": 2.5,
    "earnings": "2027-02-04",
-   "earnings_days": 54,
+   "earnings_days": 52,
    "earnings_ok": true
   },
   {
@@ -131,7 +106,7 @@
    "vol_ratio": 1.05,
    "atr_pct": 2.8,
    "earnings": "2027-02-09",
-   "earnings_days": 59,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -156,7 +131,7 @@
    "vol_ratio": 1.28,
    "atr_pct": 3.8,
    "earnings": "2027-03-15",
-   "earnings_days": 93,
+   "earnings_days": 91,
    "earnings_ok": true
   },
   {
@@ -181,7 +156,7 @@
    "vol_ratio": 0.72,
    "atr_pct": 2.5,
    "earnings": "2027-02-02",
-   "earnings_days": 52,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -206,7 +181,7 @@
    "vol_ratio": 0.92,
    "atr_pct": 2.3,
    "earnings": "2027-02-09",
-   "earnings_days": 59,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -231,32 +206,7 @@
    "vol_ratio": 0.74,
    "atr_pct": 2.7,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "NDAQ",
-   "setup": "pullback_EMA20",
-   "order": "limit",
-   "why": "откат к EMA20 110.12 в восходящем тренде, RSI 56",
-   "entry": 111.33,
-   "stop": 108.65,
-   "target": 133.6,
-   "risk_pct": 2.4,
-   "rr": 8.3,
-   "shares": 107,
-   "position_usd": 11912,
-   "risk_usd": 287,
-   "capped_by_position_limit": true,
-   "resistance_52w": 117.92,
-   "sector": "Financials",
-   "industry": "Financial Exchanges & Data",
-   "ai_hardware": false,
-   "rs_63d": 0.312,
-   "vol_ratio": 1.06,
-   "atr_pct": 2.4,
-   "earnings": "2027-01-28",
-   "earnings_days": 47,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -281,7 +231,7 @@
    "vol_ratio": 0.86,
    "atr_pct": 2.0,
    "earnings": "2027-02-01",
-   "earnings_days": 51,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -306,7 +256,7 @@
    "vol_ratio": 0.77,
    "atr_pct": 2.7,
    "earnings": "2027-02-24",
-   "earnings_days": 74,
+   "earnings_days": 72,
    "earnings_ok": true
   },
   {
@@ -331,7 +281,7 @@
    "vol_ratio": 1.04,
    "atr_pct": 2.0,
    "earnings": "2027-02-23",
-   "earnings_days": 73,
+   "earnings_days": 71,
    "earnings_ok": true
   },
   {
@@ -356,32 +306,7 @@
    "vol_ratio": 0.78,
    "atr_pct": 2.0,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "MRSH",
-   "setup": "pullback_EMA20",
-   "order": "limit",
-   "why": "откат к EMA20 210.56 в восходящем тренде, RSI 53",
-   "entry": 210.65,
-   "stop": 204.18,
-   "target": 252.78,
-   "risk_pct": 3.1,
-   "rr": 6.5,
-   "shares": 56,
-   "position_usd": 11796,
-   "risk_usd": 362,
-   "capped_by_position_limit": true,
-   "resistance_52w": 219.9,
-   "sector": "Financials",
-   "industry": "Insurance Brokers",
-   "ai_hardware": false,
-   "rs_63d": 0.26,
-   "vol_ratio": 1.34,
-   "atr_pct": 2.2,
-   "earnings": "2027-01-28",
-   "earnings_days": 47,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -406,7 +331,7 @@
    "vol_ratio": 1.39,
    "atr_pct": 3.5,
    "earnings": "2027-03-11",
-   "earnings_days": 89,
+   "earnings_days": 87,
    "earnings_ok": true
   },
   {
@@ -431,7 +356,7 @@
    "vol_ratio": 1.12,
    "atr_pct": 2.4,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -456,7 +381,7 @@
    "vol_ratio": 0.87,
    "atr_pct": 2.0,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -481,7 +406,7 @@
    "vol_ratio": 0.53,
    "atr_pct": 2.9,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -506,32 +431,7 @@
    "vol_ratio": 1.56,
    "atr_pct": 2.9,
    "earnings": "2027-02-25",
-   "earnings_days": 75,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "MA",
-   "setup": "pullback_EMA20",
-   "order": "limit",
-   "why": "откат к EMA20 659.64 в восходящем тренде, RSI 54",
-   "entry": 661.33,
-   "stop": 648.31,
-   "target": 793.6,
-   "risk_pct": 2.0,
-   "rr": 10.2,
-   "shares": 18,
-   "position_usd": 11904,
-   "risk_usd": 234,
-   "capped_by_position_limit": true,
-   "resistance_52w": 682.16,
-   "sector": "Financials",
-   "industry": "Transaction & Payment Processing Services",
-   "ai_hardware": false,
-   "rs_63d": 0.242,
-   "vol_ratio": 1.09,
-   "atr_pct": 2.0,
-   "earnings": "2027-01-28",
-   "earnings_days": 47,
+   "earnings_days": 73,
    "earnings_ok": true
   },
   {
@@ -556,7 +456,7 @@
    "vol_ratio": 1.32,
    "atr_pct": 2.4,
    "earnings": "2027-02-09",
-   "earnings_days": 59,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -581,7 +481,7 @@
    "vol_ratio": 1.5,
    "atr_pct": 3.3,
    "earnings": "2027-02-04",
-   "earnings_days": 54,
+   "earnings_days": 52,
    "earnings_ok": true
   },
   {
@@ -606,7 +506,7 @@
    "vol_ratio": 1.66,
    "atr_pct": 2.2,
    "earnings": "2027-02-18",
-   "earnings_days": 68,
+   "earnings_days": 66,
    "earnings_ok": true
   },
   {
@@ -631,7 +531,7 @@
    "vol_ratio": 1.14,
    "atr_pct": 1.9,
    "earnings": "2027-02-04",
-   "earnings_days": 54,
+   "earnings_days": 52,
    "earnings_ok": true
   },
   {
@@ -656,7 +556,7 @@
    "vol_ratio": 0.87,
    "atr_pct": 2.2,
    "earnings": "2027-02-18",
-   "earnings_days": 68,
+   "earnings_days": 66,
    "earnings_ok": true
   },
   {
@@ -681,7 +581,7 @@
    "vol_ratio": 1.1,
    "atr_pct": 1.9,
    "earnings": "2027-02-17",
-   "earnings_days": 67,
+   "earnings_days": 65,
    "earnings_ok": true
   },
   {
@@ -706,7 +606,7 @@
    "vol_ratio": 0.71,
    "atr_pct": 3.0,
    "earnings": "2027-02-10",
-   "earnings_days": 60,
+   "earnings_days": 58,
    "earnings_ok": true
   },
   {
@@ -731,7 +631,7 @@
    "vol_ratio": 0.9,
    "atr_pct": 2.2,
    "earnings": "2027-02-10",
-   "earnings_days": 60,
+   "earnings_days": 58,
    "earnings_ok": true
   },
   {
@@ -756,17 +656,121 @@
    "vol_ratio": 1.3,
    "atr_pct": 3.7,
    "earnings": "2027-02-03",
-   "earnings_days": 53,
+   "earnings_days": 51,
+   "earnings_ok": true
+  },
+  {
+   "ticker": "DGX",
+   "setup": "pullback_EMA20",
+   "order": "limit",
+   "why": "откат к EMA20 263.87 в восходящем тренде, RSI 55",
+   "entry": 264.44,
+   "stop": 258.86,
+   "target": 317.33,
+   "risk_pct": 2.1,
+   "rr": 9.5,
+   "shares": 45,
+   "position_usd": 11900,
+   "risk_usd": 251,
+   "capped_by_position_limit": true,
+   "resistance_52w": 274.88,
+   "sector": "Health Care",
+   "industry": "Health Care Services",
+   "ai_hardware": false,
+   "rs_63d": 0.199,
+   "vol_ratio": 1.02,
+   "atr_pct": 2.1,
+   "earnings": "2027-02-09",
+   "earnings_days": 57,
+   "earnings_ok": true
+  },
+  {
+   "ticker": "ABBV",
+   "setup": "pullback_EMA20",
+   "order": "limit",
+   "why": "откат к EMA20 289.97 в восходящем тренде, RSI 52",
+   "entry": 290.78,
+   "stop": 284.21,
+   "target": 348.94,
+   "risk_pct": 2.3,
+   "rr": 8.8,
+   "shares": 41,
+   "position_usd": 11922,
+   "risk_usd": 270,
+   "capped_by_position_limit": true,
+   "resistance_52w": 302.98,
+   "sector": "Health Care",
+   "industry": "Biotechnology",
+   "ai_hardware": false,
+   "rs_63d": 0.198,
+   "vol_ratio": 0.9,
+   "atr_pct": 2.1,
+   "earnings": "2027-02-03",
+   "earnings_days": 51,
+   "earnings_ok": true
+  },
+  {
+   "ticker": "COR",
+   "setup": "breakout",
+   "order": "buy stop",
+   "why": "база 7% за 10 дн. под максимумом 20 дн. 365.51",
+   "entry": 366.24,
+   "stop": 344.46,
+   "target": 439.49,
+   "risk_pct": 5.9,
+   "rr": 3.4,
+   "shares": 32,
+   "position_usd": 11720,
+   "risk_usd": 697,
+   "capped_by_position_limit": true,
+   "resistance_52w": 376.92,
+   "sector": "Health Care",
+   "industry": "Health Care Distributors",
+   "ai_hardware": false,
+   "rs_63d": 0.196,
+   "vol_ratio": 1.53,
+   "atr_pct": 2.3,
+   "earnings": "2027-02-03",
+   "earnings_days": 51,
+   "earnings_ok": true
+  },
+  {
+   "ticker": "ZBH",
+   "setup": "pullback_EMA20",
+   "order": "limit",
+   "why": "откат к EMA20 105.85 в восходящем тренде, RSI 54",
+   "entry": 106.69,
+   "stop": 102.63,
+   "target": 128.03,
+   "risk_pct": 3.8,
+   "rr": 5.3,
+   "shares": 112,
+   "position_usd": 11949,
+   "risk_usd": 455,
+   "capped_by_position_limit": true,
+   "resistance_52w": 112.55,
+   "sector": "Health Care",
+   "industry": "Health Care Equipment",
+   "ai_hardware": false,
+   "rs_63d": 0.192,
+   "vol_ratio": 1.11,
+   "atr_pct": 2.9,
+   "earnings": "2027-02-10",
+   "earnings_days": 58,
    "earnings_ok": true
   }
  ],
  "rejected_earnings": [
+  "REGN",
   "CCL",
   "RCL",
   "ACN",
+  "NDAQ",
   "PG",
   "PG",
+  "MRSH",
   "LMT",
+  "MA",
   "PPG",
   "V",
   "V",
