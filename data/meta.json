@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-15 10:59",
- "finished_utc": "2026-12-15 11:00",
+ "generated_utc": "2026-12-15 14:16",
+ "finished_utc": "2026-12-15 14:16",
  "universe": 518,
- "downloaded": 548,
+ "downloaded": 549,
  "watchlist": 46,
  "setups": 46,
  "breadth": {
-  "pct_above_sma50": 0.351,
-  "pct_above_sma200": 0.457,
+  "pct_above_sma50": 0.35,
+  "pct_above_sma200": 0.456,
   "sector_chg_5d": {
    "Communication Services": -0.0034,
-   "Consumer Discretionary": -0.0253,
+   "Consumer Discretionary": -0.0255,
    "Consumer Staples": -0.039,
    "Energy": -0.0649,
    "Financials": -0.0603,
