@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16 21:56",
+ "generated_utc": "2026-12-17 14:16",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -28,10 +28,10 @@
    "industry": "Application Software",
    "ai_hardware": false,
    "rs_63d": 0.601,
-   "vol_ratio": 0.51,
+   "vol_ratio": 0.54,
    "atr_pct": 0.5,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -56,7 +56,7 @@
    "vol_ratio": 0.74,
    "atr_pct": 3.8,
    "earnings": "2027-02-10",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   },
   {
@@ -81,7 +81,7 @@
    "vol_ratio": 0.79,
    "atr_pct": 2.7,
    "earnings": "2027-02-01",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   },
   {
@@ -103,10 +103,10 @@
    "industry": "Leisure Products",
    "ai_hardware": false,
    "rs_63d": 0.455,
-   "vol_ratio": 1.08,
+   "vol_ratio": 1.18,
    "atr_pct": 2.9,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -128,10 +128,10 @@
    "industry": "Leisure Products",
    "ai_hardware": false,
    "rs_63d": 0.455,
-   "vol_ratio": 1.08,
+   "vol_ratio": 1.18,
    "atr_pct": 2.9,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -140,13 +140,13 @@
    "order": "limit",
    "why": "откат к EMA20 145.01 в восходящем тренде, RSI 54",
    "entry": 146.71,
-   "stop": 137.72,
+   "stop": 137.71,
    "target": 176.05,
    "risk_pct": 6.1,
    "rr": 3.3,
    "shares": 81,
    "position_usd": 11884,
-   "risk_usd": 728,
+   "risk_usd": 729,
    "capped_by_position_limit": true,
    "resistance_52w": 156.99,
    "sector": "Consumer Staples",
@@ -156,7 +156,7 @@
    "vol_ratio": 1.05,
    "atr_pct": 3.8,
    "earnings": "2027-03-15",
-   "earnings_days": 89,
+   "earnings_days": 88,
    "earnings_ok": true
   },
   {
@@ -181,7 +181,7 @@
    "vol_ratio": 1.59,
    "atr_pct": 2.5,
    "earnings": "2027-02-02",
-   "earnings_days": 48,
+   "earnings_days": 47,
    "earnings_ok": true
   },
   {
@@ -203,10 +203,10 @@
    "industry": "Restaurants",
    "ai_hardware": false,
    "rs_63d": 0.333,
-   "vol_ratio": 0.86,
+   "vol_ratio": 0.91,
    "atr_pct": 2.5,
    "earnings": "2027-02-22",
-   "earnings_days": 68,
+   "earnings_days": 67,
    "earnings_ok": true
   },
   {
@@ -231,7 +231,7 @@
    "vol_ratio": 0.93,
    "atr_pct": 2.4,
    "earnings": "2027-02-08",
-   "earnings_days": 54,
+   "earnings_days": 53,
    "earnings_ok": true
   },
   {
@@ -253,10 +253,10 @@
    "industry": "Health Care Equipment",
    "ai_hardware": false,
    "rs_63d": 0.324,
-   "vol_ratio": 1.01,
+   "vol_ratio": 1.02,
    "atr_pct": 2.4,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -281,7 +281,7 @@
    "vol_ratio": 1.14,
    "atr_pct": 2.1,
    "earnings": "2027-02-02",
-   "earnings_days": 48,
+   "earnings_days": 47,
    "earnings_ok": true
   },
   {
@@ -306,7 +306,7 @@
    "vol_ratio": 0.83,
    "atr_pct": 2.3,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -328,10 +328,10 @@
    "industry": "Telecom Tower REITs",
    "ai_hardware": false,
    "rs_63d": 0.304,
-   "vol_ratio": 0.78,
+   "vol_ratio": 0.79,
    "atr_pct": 2.8,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -353,10 +353,10 @@
    "industry": "Application Software",
    "ai_hardware": false,
    "rs_63d": 0.296,
-   "vol_ratio": 0.92,
+   "vol_ratio": 0.95,
    "atr_pct": 4.5,
    "earnings": "2027-02-24",
-   "earnings_days": 70,
+   "earnings_days": 69,
    "earnings_ok": true
   },
   {
@@ -378,10 +378,10 @@
    "industry": "Communications Equipment",
    "ai_hardware": false,
    "rs_63d": 0.292,
-   "vol_ratio": 0.84,
+   "vol_ratio": 0.85,
    "atr_pct": 2.2,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -406,7 +406,7 @@
    "vol_ratio": 1.45,
    "atr_pct": 3.1,
    "earnings": "2027-02-10",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   },
   {
@@ -431,7 +431,7 @@
    "vol_ratio": 0.97,
    "atr_pct": 2.1,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -456,7 +456,7 @@
    "vol_ratio": 0.87,
    "atr_pct": 2.0,
    "earnings": "2027-02-23",
-   "earnings_days": 69,
+   "earnings_days": 68,
    "earnings_ok": true
   },
   {
@@ -478,10 +478,10 @@
    "industry": "Life Sciences Tools & Services",
    "ai_hardware": false,
    "rs_63d": 0.285,
-   "vol_ratio": 1.01,
+   "vol_ratio": 1.03,
    "atr_pct": 2.7,
    "earnings": "2027-02-24",
-   "earnings_days": 70,
+   "earnings_days": 69,
    "earnings_ok": true
   },
   {
@@ -503,10 +503,10 @@
    "industry": "Research & Consulting Services",
    "ai_hardware": false,
    "rs_63d": 0.284,
-   "vol_ratio": 1.06,
+   "vol_ratio": 1.07,
    "atr_pct": 3.2,
    "earnings": "2027-02-17",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -528,10 +528,10 @@
    "industry": "Soft Drinks",
    "ai_hardware": false,
    "rs_63d": 0.279,
-   "vol_ratio": 1.0,
+   "vol_ratio": 1.01,
    "atr_pct": 2.1,
    "earnings": "2027-02-18",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -553,10 +553,10 @@
    "industry": "Health Care Distributors",
    "ai_hardware": false,
    "rs_63d": 0.278,
-   "vol_ratio": 1.23,
+   "vol_ratio": 1.4,
    "atr_pct": 2.2,
    "earnings": "2027-02-04",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -578,10 +578,10 @@
    "industry": "Technology Distributors",
    "ai_hardware": false,
    "rs_63d": 0.276,
-   "vol_ratio": 1.11,
+   "vol_ratio": 1.26,
    "atr_pct": 4.4,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -606,7 +606,7 @@
    "vol_ratio": 1.71,
    "atr_pct": 2.8,
    "earnings": "2027-02-02",
-   "earnings_days": 48,
+   "earnings_days": 47,
    "earnings_ok": true
   },
   {
@@ -631,7 +631,7 @@
    "vol_ratio": 1.11,
    "atr_pct": 2.5,
    "earnings": "2027-02-09",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -653,10 +653,10 @@
    "industry": "Movies & Entertainment",
    "ai_hardware": false,
    "rs_63d": 0.253,
-   "vol_ratio": 1.29,
+   "vol_ratio": 1.32,
    "atr_pct": 2.2,
    "earnings": "2027-02-18",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -681,7 +681,7 @@
    "vol_ratio": 0.91,
    "atr_pct": 3.5,
    "earnings": "2027-02-11",
-   "earnings_days": 57,
+   "earnings_days": 56,
    "earnings_ok": true
   },
   {
@@ -703,10 +703,10 @@
    "industry": "Financial Exchanges & Data",
    "ai_hardware": false,
    "rs_63d": 0.24,
-   "vol_ratio": 1.2,
+   "vol_ratio": 1.24,
    "atr_pct": 1.8,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -731,7 +731,7 @@
    "vol_ratio": 1.42,
    "atr_pct": 2.4,
    "earnings": "2027-02-03",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -756,7 +756,7 @@
    "vol_ratio": 0.93,
    "atr_pct": 2.9,
    "earnings": "2027-02-10",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   }
  ],
