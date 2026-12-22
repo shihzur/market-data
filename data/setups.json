@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21 21:51",
+ "generated_utc": "2026-12-22 14:16",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -28,35 +28,10 @@
    "industry": "Application Software",
    "ai_hardware": false,
    "rs_63d": 0.484,
-   "vol_ratio": 0.59,
+   "vol_ratio": 0.61,
    "atr_pct": 0.5,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "CBOE",
-   "setup": "pullback_EMA20",
-   "order": "limit",
-   "why": "откат к EMA20 367.27 в восходящем тренде, RSI 53",
-   "entry": 368.13,
-   "stop": 354.68,
-   "target": 441.76,
-   "risk_pct": 3.7,
-   "rr": 5.5,
-   "shares": 32,
-   "position_usd": 11780,
-   "risk_usd": 430,
-   "capped_by_position_limit": true,
-   "resistance_52w": 391.37,
-   "sector": "Financials",
-   "industry": "Financial Exchanges & Data",
-   "ai_hardware": false,
-   "rs_63d": 0.459,
-   "vol_ratio": 0.64,
-   "atr_pct": 3.0,
-   "earnings": "2027-02-05",
-   "earnings_days": 46,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -78,10 +53,10 @@
    "industry": "Restaurants",
    "ai_hardware": false,
    "rs_63d": 0.302,
-   "vol_ratio": 0.64,
+   "vol_ratio": 0.66,
    "atr_pct": 2.5,
    "earnings": "2027-02-22",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -106,7 +81,7 @@
    "vol_ratio": 0.48,
    "atr_pct": 3.9,
    "earnings": "2027-02-17",
-   "earnings_days": 58,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -128,10 +103,10 @@
    "industry": "Communications Equipment",
    "ai_hardware": false,
    "rs_63d": 0.297,
-   "vol_ratio": 0.66,
+   "vol_ratio": 0.78,
    "atr_pct": 2.1,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -156,7 +131,7 @@
    "vol_ratio": 0.75,
    "atr_pct": 1.9,
    "earnings": "2027-02-23",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -165,13 +140,13 @@
    "order": "limit",
    "why": "откат к SMA50 401.64 в восходящем тренде, RSI 47",
    "entry": 404.27,
-   "stop": 388.88,
+   "stop": 388.83,
    "target": 485.12,
    "risk_pct": 3.8,
-   "rr": 5.3,
+   "rr": 5.2,
    "shares": 29,
    "position_usd": 11724,
-   "risk_usd": 446,
+   "risk_usd": 448,
    "capped_by_position_limit": true,
    "resistance_52w": 469.97,
    "sector": "Information Technology",
@@ -179,9 +154,9 @@
    "ai_hardware": false,
    "rs_63d": 0.291,
    "vol_ratio": 0.76,
-   "atr_pct": 3.0,
+   "atr_pct": 3.1,
    "earnings": "2027-02-10",
-   "earnings_days": 51,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -206,7 +181,7 @@
    "vol_ratio": 1.0,
    "atr_pct": 3.0,
    "earnings": "2027-02-17",
-   "earnings_days": 58,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -231,7 +206,7 @@
    "vol_ratio": 1.03,
    "atr_pct": 2.2,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -256,7 +231,7 @@
    "vol_ratio": 1.03,
    "atr_pct": 2.2,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -281,7 +256,7 @@
    "vol_ratio": 0.92,
    "atr_pct": 2.8,
    "earnings": "2027-02-17",
-   "earnings_days": 58,
+   "earnings_days": 57,
    "earnings_ok": true
   },
   {
@@ -306,7 +281,7 @@
    "vol_ratio": 0.78,
    "atr_pct": 2.3,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -331,7 +306,7 @@
    "vol_ratio": 1.04,
    "atr_pct": 3.2,
    "earnings": "2027-02-11",
-   "earnings_days": 52,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -356,7 +331,7 @@
    "vol_ratio": 0.77,
    "atr_pct": 2.8,
    "earnings": "2027-03-04",
-   "earnings_days": 73,
+   "earnings_days": 72,
    "earnings_ok": true
   },
   {
@@ -381,7 +356,7 @@
    "vol_ratio": 1.1,
    "atr_pct": 1.9,
    "earnings": "2027-02-18",
-   "earnings_days": 59,
+   "earnings_days": 58,
    "earnings_ok": true
   },
   {
@@ -403,10 +378,10 @@
    "industry": "Multi-Sector Holdings",
    "ai_hardware": false,
    "rs_63d": 0.213,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.82,
    "atr_pct": 1.5,
    "earnings": "2027-03-01",
-   "earnings_days": 70,
+   "earnings_days": 69,
    "earnings_ok": true
   },
   {
@@ -415,23 +390,23 @@
    "order": "limit",
    "why": "откат к EMA20 569.58 в восходящем тренде, RSI 58",
    "entry": 577.74,
-   "stop": 550.62,
+   "stop": 550.61,
    "target": 693.29,
    "risk_pct": 4.7,
    "rr": 4.3,
    "shares": 20,
    "position_usd": 11555,
-   "risk_usd": 542,
+   "risk_usd": 543,
    "capped_by_position_limit": true,
    "resistance_52w": 596.92,
    "sector": "Financials",
    "industry": "Multi-Sector Holdings",
    "ai_hardware": false,
    "rs_63d": 0.213,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.82,
    "atr_pct": 1.5,
    "earnings": "2027-03-01",
-   "earnings_days": 70,
+   "earnings_days": 69,
    "earnings_ok": true
   },
   {
@@ -453,10 +428,10 @@
    "industry": "Hotels, Resorts & Cruise Lines",
    "ai_hardware": false,
    "rs_63d": 0.21,
-   "vol_ratio": 0.63,
+   "vol_ratio": 0.65,
    "atr_pct": 3.1,
    "earnings": "2027-02-11",
-   "earnings_days": 52,
+   "earnings_days": 51,
    "earnings_ok": true
   },
   {
@@ -478,10 +453,10 @@
    "industry": "Health Care Services",
    "ai_hardware": false,
    "rs_63d": 0.209,
-   "vol_ratio": 0.7,
+   "vol_ratio": 0.71,
    "atr_pct": 2.0,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -503,10 +478,10 @@
    "industry": "Health Care Services",
    "ai_hardware": false,
    "rs_63d": 0.209,
-   "vol_ratio": 0.7,
+   "vol_ratio": 0.71,
    "atr_pct": 2.0,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -517,7 +492,7 @@
    "entry": 493.15,
    "stop": 459.37,
    "target": 591.79,
-   "risk_pct": 6.8,
+   "risk_pct": 6.9,
    "rr": 2.9,
    "shares": 24,
    "position_usd": 11836,
@@ -531,7 +506,7 @@
    "vol_ratio": 0.47,
    "atr_pct": 2.7,
    "earnings": "2027-02-10",
-   "earnings_days": 51,
+   "earnings_days": 50,
    "earnings_ok": true
   },
   {
@@ -556,7 +531,7 @@
    "vol_ratio": 0.59,
    "atr_pct": 2.9,
    "earnings": "2027-02-25",
-   "earnings_days": 66,
+   "earnings_days": 65,
    "earnings_ok": true
   },
   {
@@ -581,7 +556,7 @@
    "vol_ratio": 1.1,
    "atr_pct": 2.1,
    "earnings": "2027-02-23",
-   "earnings_days": 64,
+   "earnings_days": 63,
    "earnings_ok": true
   },
   {
@@ -606,7 +581,7 @@
    "vol_ratio": 0.89,
    "atr_pct": 3.2,
    "earnings": "2027-03-11",
-   "earnings_days": 80,
+   "earnings_days": 79,
    "earnings_ok": true
   },
   {
@@ -628,10 +603,10 @@
    "industry": "Health Care Equipment",
    "ai_hardware": false,
    "rs_63d": 0.197,
-   "vol_ratio": 0.8,
+   "vol_ratio": 0.81,
    "atr_pct": 2.3,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -656,7 +631,7 @@
    "vol_ratio": 0.74,
    "atr_pct": 3.3,
    "earnings": "2027-02-09",
-   "earnings_days": 50,
+   "earnings_days": 49,
    "earnings_ok": true
   },
   {
@@ -665,7 +640,7 @@
    "order": "limit",
    "why": "откат к SMA50 276.63 в восходящем тренде, RSI 49",
    "entry": 279.1,
-   "stop": 271.0,
+   "stop": 270.99,
    "target": 334.92,
    "risk_pct": 2.9,
    "rr": 6.9,
@@ -678,10 +653,10 @@
    "industry": "Construction Materials",
    "ai_hardware": false,
    "rs_63d": 0.19,
-   "vol_ratio": 0.68,
+   "vol_ratio": 0.69,
    "atr_pct": 2.9,
    "earnings": "2027-02-16",
-   "earnings_days": 57,
+   "earnings_days": 56,
    "earnings_ok": true
   },
   {
@@ -706,7 +681,7 @@
    "vol_ratio": 0.72,
    "atr_pct": 2.4,
    "earnings": "2027-02-18",
-   "earnings_days": 59,
+   "earnings_days": 58,
    "earnings_ok": true
   },
   {
@@ -731,11 +706,12 @@
    "vol_ratio": 0.92,
    "atr_pct": 2.3,
    "earnings": "2027-03-24",
-   "earnings_days": 93,
+   "earnings_days": 92,
    "earnings_ok": true
   }
  ],
  "rejected_earnings": [
+  "CBOE",
   "IDXX",
   "RCL",
   "DIS",
