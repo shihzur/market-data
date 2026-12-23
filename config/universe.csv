@@ -12,7 +12,6 @@ APD,Air Products,Materials,Industrial Gases
 ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
 AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure
 ALB,Albemarle Corporation,Materials,Specialty Chemicals
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs
 ALGN,Align Technology,Health Care,Health Care Supplies
 ALLE,Allegion,Industrials,Building Products
 LNT,Alliant Energy,Utilities,Electric Utilities
@@ -96,6 +95,7 @@ CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals
 CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services
 SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage
 CHTR,Charter Communications,Communication Services,Cable & Satellite
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation
 CVX,Chevron Corporation,Energy,Integrated Oil & Gas
 CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants
 CB,Chubb Limited,Financials,Property & Casualty Insurance
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology,Semiconductors
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
 MCO,Moody's Corporation,Financials,Financial Exchanges & Data
 MS,Morgan Stanley,Financials,Investment Banking & Brokerage
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals
 MSI,Motorola Solutions,Information Technology,Communications Equipment
 MSCI,MSCI,Financials,Financial Exchanges & Data
 NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data
@@ -393,6 +392,7 @@ RVTY,Revvity,Health Care,Health Care Equipment
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
+ROIV,Roivant Sciences,Health Care,Biotechnology
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
 ROST,Ross Stores,Consumer Discretionary,Apparel Retail
