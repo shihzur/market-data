@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 19:41",
+ "generated_utc": "2026-12-25 18:59",
  "risk_usd": 865.0,
  "rules": {
   "target_pct": 0.2,
@@ -7,7 +7,7 @@
   "max_stop_pct": 0.08,
   "earnings_buffer_days": 45
  },
- "total_raw": 141,
+ "total_raw": 139,
  "setups": [
   {
    "ticker": "PTC",
@@ -31,17 +31,17 @@
    "vol_ratio": 0.17,
    "atr_pct": 0.4,
    "earnings": "2027-02-09",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   },
   {
    "ticker": "DPZ",
    "setup": "breakout",
    "order": "buy stop",
-   "why": "база 8% за 10 дн. под максимумом 20 дн. 379.42",
-   "entry": 380.18,
-   "stop": 357.21,
-   "target": 456.22,
+   "why": "база 8% за 10 дн. под максимумом 20 дн. 379.45",
+   "entry": 380.21,
+   "stop": 357.23,
+   "target": 456.25,
    "risk_pct": 6.0,
    "rr": 3.3,
    "shares": 31,
@@ -53,10 +53,10 @@
    "industry": "Restaurants",
    "ai_hardware": false,
    "rs_63d": 0.35,
-   "vol_ratio": 0.36,
+   "vol_ratio": 0.47,
    "atr_pct": 2.3,
    "earnings": "2027-02-22",
-   "earnings_days": 60,
+   "earnings_days": 59,
    "earnings_ok": true
   },
   {
@@ -78,10 +78,10 @@
    "industry": "Consumer Staples Merchandise Retail",
    "ai_hardware": false,
    "rs_63d": 0.346,
-   "vol_ratio": 0.33,
+   "vol_ratio": 0.34,
    "atr_pct": 3.4,
    "earnings": "2027-03-15",
-   "earnings_days": 81,
+   "earnings_days": 80,
    "earnings_ok": true
   },
   {
@@ -103,10 +103,10 @@
    "industry": "Commercial & Residential Mortgage Finance",
    "ai_hardware": false,
    "rs_63d": 0.339,
-   "vol_ratio": 0.3,
+   "vol_ratio": 0.34,
    "atr_pct": 3.9,
    "earnings": "2027-02-22",
-   "earnings_days": 60,
+   "earnings_days": 59,
    "earnings_ok": true
   },
   {
@@ -128,10 +128,10 @@
    "industry": "Commercial & Residential Mortgage Finance",
    "ai_hardware": false,
    "rs_63d": 0.339,
-   "vol_ratio": 0.3,
+   "vol_ratio": 0.34,
    "atr_pct": 3.9,
    "earnings": "2027-02-22",
-   "earnings_days": 60,
+   "earnings_days": 59,
    "earnings_ok": true
   },
   {
@@ -156,7 +156,7 @@
    "vol_ratio": 0.17,
    "atr_pct": 2.7,
    "earnings": "2027-02-17",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -181,32 +181,7 @@
    "vol_ratio": 0.14,
    "atr_pct": 2.8,
    "earnings": "2027-02-10",
-   "earnings_days": 48,
-   "earnings_ok": true
-  },
-  {
-   "ticker": "TSN",
-   "setup": "breakout",
-   "order": "buy stop",
-   "why": "база 4% за 10 дн. под максимумом 20 дн. 64.98",
-   "entry": 65.11,
-   "stop": 61.82,
-   "target": 78.13,
-   "risk_pct": 5.1,
-   "rr": 4.0,
-   "shares": 184,
-   "position_usd": 11980,
-   "risk_usd": 605,
-   "capped_by_position_limit": true,
-   "resistance_52w": 69.48,
-   "sector": "Consumer Staples",
-   "industry": "Packaged Foods & Meats",
-   "ai_hardware": false,
-   "rs_63d": 0.303,
-   "vol_ratio": 0.23,
-   "atr_pct": 2.2,
-   "earnings": "2027-02-08",
-   "earnings_days": 46,
+   "earnings_days": 47,
    "earnings_ok": true
   },
   {
@@ -215,7 +190,7 @@
    "order": "buy stop",
    "why": "база 7% за 10 дн. под максимумом 20 дн. 574.52",
    "entry": 575.67,
-   "stop": 548.0,
+   "stop": 548.01,
    "target": 690.8,
    "risk_pct": 4.8,
    "rr": 4.2,
@@ -228,10 +203,10 @@
    "industry": "Communications Equipment",
    "ai_hardware": false,
    "rs_63d": 0.297,
-   "vol_ratio": 0.17,
+   "vol_ratio": 0.31,
    "atr_pct": 1.9,
    "earnings": "2027-02-09",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   },
   {
@@ -256,7 +231,7 @@
    "vol_ratio": 0.31,
    "atr_pct": 2.8,
    "earnings": "2027-02-24",
-   "earnings_days": 62,
+   "earnings_days": 61,
    "earnings_ok": true
   },
   {
@@ -281,7 +256,7 @@
    "vol_ratio": 0.4,
    "atr_pct": 1.8,
    "earnings": "2027-02-23",
-   "earnings_days": 61,
+   "earnings_days": 60,
    "earnings_ok": true
   },
   {
@@ -303,10 +278,10 @@
    "industry": "Health Care Equipment",
    "ai_hardware": false,
    "rs_63d": 0.282,
-   "vol_ratio": 0.17,
+   "vol_ratio": 0.23,
    "atr_pct": 2.0,
    "earnings": "2027-02-09",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   },
   {
@@ -328,10 +303,10 @@
    "industry": "Health Care Equipment",
    "ai_hardware": false,
    "rs_63d": 0.282,
-   "vol_ratio": 0.17,
+   "vol_ratio": 0.23,
    "atr_pct": 2.0,
    "earnings": "2027-02-09",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   },
   {
@@ -356,7 +331,7 @@
    "vol_ratio": 0.31,
    "atr_pct": 2.5,
    "earnings": "2027-02-17",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -381,7 +356,7 @@
    "vol_ratio": 0.39,
    "atr_pct": 1.7,
    "earnings": "2027-02-18",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   },
   {
@@ -406,7 +381,7 @@
    "vol_ratio": 0.39,
    "atr_pct": 1.7,
    "earnings": "2027-02-18",
-   "earnings_days": 56,
+   "earnings_days": 55,
    "earnings_ok": true
   },
   {
@@ -431,7 +406,7 @@
    "vol_ratio": 0.26,
    "atr_pct": 2.6,
    "earnings": "2027-03-04",
-   "earnings_days": 70,
+   "earnings_days": 69,
    "earnings_ok": true
   },
   {
@@ -453,10 +428,10 @@
    "industry": "Water Utilities",
    "ai_hardware": false,
    "rs_63d": 0.224,
-   "vol_ratio": 0.19,
+   "vol_ratio": 0.3,
    "atr_pct": 1.8,
    "earnings": "2027-02-17",
-   "earnings_days": 55,
+   "earnings_days": 54,
    "earnings_ok": true
   },
   {
@@ -481,7 +456,7 @@
    "vol_ratio": 0.23,
    "atr_pct": 2.8,
    "earnings": "2027-02-11",
-   "earnings_days": 49,
+   "earnings_days": 48,
    "earnings_ok": true
   },
   {
@@ -503,10 +478,10 @@
    "industry": "Oil & Gas Storage & Transportation",
    "ai_hardware": false,
    "rs_63d": 0.221,
-   "vol_ratio": 0.19,
+   "vol_ratio": 0.21,
    "atr_pct": 2.6,
    "earnings": "2027-02-25",
-   "earnings_days": 63,
+   "earnings_days": 62,
    "earnings_ok": true
   },
   {
@@ -528,10 +503,10 @@
    "industry": "Environmental & Facilities Services",
    "ai_hardware": false,
    "rs_63d": 0.221,
-   "vol_ratio": 0.22,
+   "vol_ratio": 0.32,
    "atr_pct": 1.6,
    "earnings": "2027-02-16",
-   "earnings_days": 54,
+   "earnings_days": 53,
    "earnings_ok": true
   },
   {
@@ -553,10 +528,10 @@
    "industry": "Environmental & Facilities Services",
    "ai_hardware": false,
    "rs_63d": 0.221,
-   "vol_ratio": 0.22,
+   "vol_ratio": 0.32,
    "atr_pct": 1.6,
    "earnings": "2027-02-16",
-   "earnings_days": 54,
+   "earnings_days": 53,
    "earnings_ok": true
   },
   {
@@ -578,10 +553,10 @@
    "industry": "Health Care Equipment",
    "ai_hardware": false,
    "rs_63d": 0.22,
-   "vol_ratio": 0.2,
+   "vol_ratio": 0.31,
    "atr_pct": 2.5,
    "earnings": "2027-02-10",
-   "earnings_days": 48,
+   "earnings_days": 47,
    "earnings_ok": true
   },
   {
@@ -606,7 +581,7 @@
    "vol_ratio": 0.35,
    "atr_pct": 2.5,
    "earnings": "2027-02-16",
-   "earnings_days": 54,
+   "earnings_days": 53,
    "earnings_ok": true
   },
   {
@@ -631,7 +606,7 @@
    "vol_ratio": 0.19,
    "atr_pct": 2.1,
    "earnings": "2027-02-09",
-   "earnings_days": 47,
+   "earnings_days": 46,
    "earnings_ok": true
   }
  ],
@@ -647,6 +622,7 @@
   "IBM",
   "MCK",
   "MRSH",
+  "TSN",
   "NDAQ",
   "BRO",
   "ROIV",
